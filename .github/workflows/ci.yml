@@ -22,7 +22,7 @@ jobs:
       HUGO_VERSION: "0.145.0"
     steps:
       - name: Check out repository and theme
-        uses: actions/checkout@v6.0.3
+        uses: actions/checkout@v7.0.1
         with:
           submodules: recursive
           persist-credentials: false
